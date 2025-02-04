@@ -149,7 +149,7 @@ subxt = "0.38.1"                # ✅ Cross-chain DeFi payouts for music streami
 
 # src/ai-analytics_dashboard.rs
 
-``rs
+```rs
 use axum::{routing::get, Router, Json};
 use std::sync::Arc;
 use tokio::sync::RwLock;
